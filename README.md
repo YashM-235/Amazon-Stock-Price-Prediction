@@ -59,4 +59,6 @@ Bennett University
 
 For academic and educational use.
 
+## Dataset : https://www.kaggle.com/datasets/aenes95/amazon-stock-price-prediction/data?select=mydata.csv
+
 *For detailed methodology and results, see the included report and notebook files.*
